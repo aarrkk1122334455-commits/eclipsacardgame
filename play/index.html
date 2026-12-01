@@ -508,7 +508,22 @@ body.mobile .dbar{padding-right:110px}body.mobile .dbar button{padding:6px 8px;f
 .mattag{position:absolute;left:50%;top:-2px;transform:translate(-50%,-100%);z-index:6;font-size:13px;font-weight:bold;white-space:nowrap;background:#140b10e6;border:1px solid var(--line);border-radius:10px;padding:1px 10px}
 .mat.opp .mattag{top:auto;bottom:-2px;transform:translate(-50%,100%)}
 .mat.turn .mattag{border-color:var(--gold);color:var(--gold)}.mat.foe .mattag{border-color:#ff6a6a;color:#ffb0b0}
-#table.four .mattag{top:4px;transform:translateX(-50%)}#table.four .mat.opp .mattag{bottom:4px;transform:translateX(-50%)}
+#table.four .mattag{top:4px;bottom:auto;transform:translateX(-50%);max-width:62%;display:flex;gap:4px;box-sizing:border-box}
+.mattag span{flex:none}.mattag .mtn{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#table.four .mat.opp .mattag{top:auto;bottom:4px;transform:translateX(-50%)}
+/* 2v2 on small mats (phone / tablet): smaller labels so the cards stay visible */
+#table.four .mat.small .mattag{font-size:10px;line-height:1.3;padding:0 7px;top:2px}
+#table.four .mat.small.opp .mattag{top:auto;bottom:2px}
+#table.four .mat.small .pow{font-size:10px;padding:0 3px;border-radius:7px}
+#table.four .mat.small .cnt{font-size:10px;white-space:nowrap}
+#table.four .mat.small .manalabel{font-size:9px;line-height:1.3;padding:0 4px;right:2px;bottom:1px}
+#table.four .mat.tiny .mattag{font-size:8px;padding:0 5px;top:1px}
+#table.four .mat.tiny.opp .mattag{top:auto;bottom:1px}
+#table.four .mat.tiny .pow{font-size:7px;line-height:1.3;padding:0 1px;border-radius:4px}
+#table.four .mat.tiny .cnt{font-size:8px;bottom:1px}
+#table.four .mat.tiny .lifestack>.cnt{display:none} /* the label already shows the life total */
+#table.four .mat.tiny .manalabel{font-size:7px;padding:0 3px}
+#table.four .mat.small .guardsum{font-size:10px;padding:0 5px;bottom:-14px}
 #table .mat.turn{box-shadow:0 0 0 2px var(--gold),0 0 34px #f2b54b66,0 30px 40px #000c}
 #table .mat::after{content:"";position:absolute;inset:0;border-radius:12px;pointer-events:none;background:linear-gradient(105deg,transparent 35%,#ffffff12 48%,transparent 60%);background-size:300% 100%;animation:matSheen 9s ease-in-out infinite}
 #table .mat.opp::after{animation-delay:4.5s}
@@ -1693,7 +1708,7 @@ body.mobile #deckb #dlist,body.mobile #deckb #dgrid{overflow-y:auto;min-height:0
   <div class="gnote">ใช้เหรียญ (เหรียญ) ที่ได้จากการเล่น · ชนะได้ <b>5000</b> · แพ้ได้ <b>2500</b> · ได้การ์ดซ้ำ คืน <b>100</b> เหรียญ</div>
 </div>
 
-<script>window.ASSET={"A_a9_akit.png": "img/A_a9_akit.webp", "A_a9_bod.png": "img/A_a9_bod.webp", "A_a9_fok.png": "img/A_a9_fok.webp", "A_a9_luart.png": "img/A_a9_luart.webp", "A_a9_lyx.png": "img/A_a9_lyx.webp", "A_a9_nikki.png": "img/A_a9_nikki.webp", "A_a9_peach.png": "img/A_a9_peach.webp", "A_a9_qf.png": "img/A_a9_qf.webp", "A_a9_qfcute.png": "img/A_a9_qfcute.webp", "A_a9_qffluff.png": "img/A_a9_qffluff.webp", "A_a9_smile.png": "img/A_a9_smile.webp", "A_a9_tsukinol.png": "img/A_a9_tsukinol.webp", "A_bingyue.png": "img/A_bingyue.webp", "A_g_farmer.png": "img/A_g_farmer.webp", "A_g_gate.png": "img/A_g_gate.webp", "A_g_shield.png": "img/A_g_shield.webp", "A_g_sword.png": "img/A_g_sword.webp", "A_g_vip.png": "img/A_g_vip.webp", "A_grandpa.png": "img/A_grandpa.webp", "A_luart.png": "img/A_luart.webp", "A_tianxing.png": "img/A_tianxing.webp", "A_wc_diver.png": "img/A_wc_diver.webp", "A_wc_doctor.png": "img/A_wc_doctor.webp", "A_wc_farmer.png": "img/A_wc_farmer.webp", "A_wc_fish.png": "img/A_wc_fish.webp", "A_wc_flood.png": "img/A_wc_flood.webp", "A_wc_isit.png": "img/A_wc_isit.webp", "A_wc_sheath.png": "img/A_wc_sheath.webp", "A_wc_stay.png": "img/A_wc_stay.webp", "A_wc_where.png": "img/A_wc_where.webp", "A_weichen.png": "img/A_weichen.webp", "A_x_bingyue1.png": "img/A_x_bingyue1.webp", "A_x_bingyue2.png": "img/A_x_bingyue2.webp", "A_x_tianxing.png": "img/A_x_tianxing.webp", "A_x_yaoxing1.png": "img/A_x_yaoxing1.webp", "A_x_yaoxing5.png": "img/A_x_yaoxing5.webp", "A_yaoming.png": "img/A_yaoming.webp", "A_yaoxing.png": "img/A_yaoxing.webp", "A_yaoxingmini.png": "img/A_yaoxingmini.webp", "E_bind.png": "img/E_bind.webp", "E_bind_jin.png": "img/E_bind_jin.webp", "E_death.png": "img/E_death.webp", "E_firstday.png": "img/E_firstday.webp", "E_goaway.png": "img/E_goaway.webp", "E_inn.png": "img/E_inn.webp", "E_inn_cat.png": "img/E_inn_cat.webp", "E_inn_fire.png": "img/E_inn_fire.webp", "E_inn_jin.png": "img/E_inn_jin.webp", "E_inn_sera.png": "img/E_inn_sera.webp", "E_love.png": "img/E_love.webp", "E_meeting.png": "img/E_meeting.webp", "E_n_cheat.png": "img/E_n_cheat.webp", "E_n_fate.png": "img/E_n_fate.webp", "E_n_final.png": "img/E_n_final.webp", "E_n_guilty.png": "img/E_n_guilty.webp", "E_n_letter.png": "img/E_n_letter.webp", "E_n_love.png": "img/E_n_love.webp", "E_n_nightmare.png": "img/E_n_nightmare.webp", "E_n_nowin.png": "img/E_n_nowin.webp", "E_n_story.png": "img/E_n_story.webp", "E_n_stranger.png": "img/E_n_stranger.webp", "E_n_warn.png": "img/E_n_warn.webp", "E_pointless.png": "img/E_pointless.webp", "E_prepare.png": "img/E_prepare.webp", "E_queue.png": "img/E_queue.webp", "E_signal.png": "img/E_signal.webp", "E_spare.png": "img/E_spare.webp", "E_x_meet.png": "img/E_x_meet.webp", "E_x_moon.png": "img/E_x_moon.webp", "E_x_origin.png": "img/E_x_origin.webp", "E_x_sail.png": "img/E_x_sail.webp", "E_x_shield.png": "img/E_x_shield.webp", "E_x_stance.png": "img/E_x_stance.webp", "E_x_wckid.png": "img/E_x_wckid.webp", "E_x_wcwhere.png": "img/E_x_wcwhere.webp", "L_longyexin.png": "img/L_longyexin.webp", "L_lyx9.png": "img/L_lyx9.webp", "L_peach.png": "img/L_peach.webp", "L_qinfei.png": "img/L_qinfei.webp", "L_tsukinol.png": "img/L_tsukinol.webp", "L_weichen.png": "img/L_weichen.webp", "L_xuan.png": "img/L_xuan.webp", "L_xuan9.png": "img/L_xuan9.webp", "S_peach.png": "img/S_peach.webp", "V_ship.png": "img/V_ship.webp", "V_teahouse.png": "img/V_teahouse.webp", "X_xuan2.png": "img/X_xuan2.webp", "back.png": "img/back.webp", "back_ch.png": "img/back_ch.webp", "back_mana.png": "img/back_mana.webp", "bg_menu.png": "img/bg_menu.webp", "dg_beam.png": "img/dg_beam.webp", "dg_cloud_0.png": "img/dg_cloud_0.webp", "dg_cloud_1.png": "img/dg_cloud_1.webp", "dg_cloud_2.png": "img/dg_cloud_2.webp", "dg_cloud_swirl.png": "img/dg_cloud_swirl.webp", "dg_gate_inner.png": "img/dg_gate_inner.webp", "dg_gate_outer.png": "img/dg_gate_outer.webp", "dg_glow.png": "img/dg_glow.webp", "dg_shard0.png": "img/dg_shard0.webp", "dg_shard1.png": "img/dg_shard1.webp", "dg_shard10.png": "img/dg_shard10.webp", "dg_shard11.png": "img/dg_shard11.webp", "dg_shard12.png": "img/dg_shard12.webp", "dg_shard13.png": "img/dg_shard13.webp", "dg_shard14.png": "img/dg_shard14.webp", "dg_shard15.png": "img/dg_shard15.webp", "dg_shard16.png": "img/dg_shard16.webp", "dg_shard17.png": "img/dg_shard17.webp", "dg_shard2.png": "img/dg_shard2.webp", "dg_shard3.png": "img/dg_shard3.webp", "dg_shard4.png": "img/dg_shard4.webp", "dg_shard5.png": "img/dg_shard5.webp", "dg_shard6.png": "img/dg_shard6.webp", "dg_shard7.png": "img/dg_shard7.webp", "dg_shard8.png": "img/dg_shard8.webp", "dg_shard9.png": "img/dg_shard9.webp", "dg_shockwave.png": "img/dg_shockwave.webp", "dg_smoke.png": "img/dg_smoke.webp", "dg_streak.png": "img/dg_streak.webp", "dg_vortex_user.png": "img/dg_vortex_user.webp", "eye_flesh.png": "img/eye_flesh.webp", "eye_iris.png": "img/eye_iris.webp", "field.png": "img/field.webp", "fx_magic_e.png": "img/fx_magic_e.webp", "fx_mg_flare.png": "img/fx_mg_flare.webp", "fx_mg_ring.png": "img/fx_mg_ring.webp", "fx_mg_shard.png": "img/fx_mg_shard.webp", "fx_mg_streak.png": "img/fx_mg_streak.webp", "fx_naka.png": "img/fx_naka.webp", "fx_peachmagic.png": "img/fx_peachmagic.webp", "haki.png": "img/haki.webp", "kw_rest.png": "img/kw_rest.webp", "kw_rush.png": "img/kw_rush.webp", "kw_stand.png": "img/kw_stand.webp", "logo.png": "img/logo.webp", "mana.png": "img/mana.webp", "ship_art.png": "img/ship_art.webp"};window.GAME_VERSION=59;</script>
+<script>window.ASSET={"A_a9_akit.png": "img/A_a9_akit.webp", "A_a9_bod.png": "img/A_a9_bod.webp", "A_a9_fok.png": "img/A_a9_fok.webp", "A_a9_luart.png": "img/A_a9_luart.webp", "A_a9_lyx.png": "img/A_a9_lyx.webp", "A_a9_nikki.png": "img/A_a9_nikki.webp", "A_a9_peach.png": "img/A_a9_peach.webp", "A_a9_qf.png": "img/A_a9_qf.webp", "A_a9_qfcute.png": "img/A_a9_qfcute.webp", "A_a9_qffluff.png": "img/A_a9_qffluff.webp", "A_a9_smile.png": "img/A_a9_smile.webp", "A_a9_tsukinol.png": "img/A_a9_tsukinol.webp", "A_bingyue.png": "img/A_bingyue.webp", "A_g_farmer.png": "img/A_g_farmer.webp", "A_g_gate.png": "img/A_g_gate.webp", "A_g_shield.png": "img/A_g_shield.webp", "A_g_sword.png": "img/A_g_sword.webp", "A_g_vip.png": "img/A_g_vip.webp", "A_grandpa.png": "img/A_grandpa.webp", "A_luart.png": "img/A_luart.webp", "A_tianxing.png": "img/A_tianxing.webp", "A_wc_diver.png": "img/A_wc_diver.webp", "A_wc_doctor.png": "img/A_wc_doctor.webp", "A_wc_farmer.png": "img/A_wc_farmer.webp", "A_wc_fish.png": "img/A_wc_fish.webp", "A_wc_flood.png": "img/A_wc_flood.webp", "A_wc_isit.png": "img/A_wc_isit.webp", "A_wc_sheath.png": "img/A_wc_sheath.webp", "A_wc_stay.png": "img/A_wc_stay.webp", "A_wc_where.png": "img/A_wc_where.webp", "A_weichen.png": "img/A_weichen.webp", "A_x_bingyue1.png": "img/A_x_bingyue1.webp", "A_x_bingyue2.png": "img/A_x_bingyue2.webp", "A_x_tianxing.png": "img/A_x_tianxing.webp", "A_x_yaoxing1.png": "img/A_x_yaoxing1.webp", "A_x_yaoxing5.png": "img/A_x_yaoxing5.webp", "A_yaoming.png": "img/A_yaoming.webp", "A_yaoxing.png": "img/A_yaoxing.webp", "A_yaoxingmini.png": "img/A_yaoxingmini.webp", "E_bind.png": "img/E_bind.webp", "E_bind_jin.png": "img/E_bind_jin.webp", "E_death.png": "img/E_death.webp", "E_firstday.png": "img/E_firstday.webp", "E_goaway.png": "img/E_goaway.webp", "E_inn.png": "img/E_inn.webp", "E_inn_cat.png": "img/E_inn_cat.webp", "E_inn_fire.png": "img/E_inn_fire.webp", "E_inn_jin.png": "img/E_inn_jin.webp", "E_inn_sera.png": "img/E_inn_sera.webp", "E_love.png": "img/E_love.webp", "E_meeting.png": "img/E_meeting.webp", "E_n_cheat.png": "img/E_n_cheat.webp", "E_n_fate.png": "img/E_n_fate.webp", "E_n_final.png": "img/E_n_final.webp", "E_n_guilty.png": "img/E_n_guilty.webp", "E_n_letter.png": "img/E_n_letter.webp", "E_n_love.png": "img/E_n_love.webp", "E_n_nightmare.png": "img/E_n_nightmare.webp", "E_n_nowin.png": "img/E_n_nowin.webp", "E_n_story.png": "img/E_n_story.webp", "E_n_stranger.png": "img/E_n_stranger.webp", "E_n_warn.png": "img/E_n_warn.webp", "E_pointless.png": "img/E_pointless.webp", "E_prepare.png": "img/E_prepare.webp", "E_queue.png": "img/E_queue.webp", "E_signal.png": "img/E_signal.webp", "E_spare.png": "img/E_spare.webp", "E_x_meet.png": "img/E_x_meet.webp", "E_x_moon.png": "img/E_x_moon.webp", "E_x_origin.png": "img/E_x_origin.webp", "E_x_sail.png": "img/E_x_sail.webp", "E_x_shield.png": "img/E_x_shield.webp", "E_x_stance.png": "img/E_x_stance.webp", "E_x_wckid.png": "img/E_x_wckid.webp", "E_x_wcwhere.png": "img/E_x_wcwhere.webp", "L_longyexin.png": "img/L_longyexin.webp", "L_lyx9.png": "img/L_lyx9.webp", "L_peach.png": "img/L_peach.webp", "L_qinfei.png": "img/L_qinfei.webp", "L_tsukinol.png": "img/L_tsukinol.webp", "L_weichen.png": "img/L_weichen.webp", "L_xuan.png": "img/L_xuan.webp", "L_xuan9.png": "img/L_xuan9.webp", "S_peach.png": "img/S_peach.webp", "V_ship.png": "img/V_ship.webp", "V_teahouse.png": "img/V_teahouse.webp", "X_xuan2.png": "img/X_xuan2.webp", "back.png": "img/back.webp", "back_ch.png": "img/back_ch.webp", "back_mana.png": "img/back_mana.webp", "bg_menu.png": "img/bg_menu.webp", "dg_beam.png": "img/dg_beam.webp", "dg_cloud_0.png": "img/dg_cloud_0.webp", "dg_cloud_1.png": "img/dg_cloud_1.webp", "dg_cloud_2.png": "img/dg_cloud_2.webp", "dg_cloud_swirl.png": "img/dg_cloud_swirl.webp", "dg_gate_inner.png": "img/dg_gate_inner.webp", "dg_gate_outer.png": "img/dg_gate_outer.webp", "dg_glow.png": "img/dg_glow.webp", "dg_shard0.png": "img/dg_shard0.webp", "dg_shard1.png": "img/dg_shard1.webp", "dg_shard10.png": "img/dg_shard10.webp", "dg_shard11.png": "img/dg_shard11.webp", "dg_shard12.png": "img/dg_shard12.webp", "dg_shard13.png": "img/dg_shard13.webp", "dg_shard14.png": "img/dg_shard14.webp", "dg_shard15.png": "img/dg_shard15.webp", "dg_shard16.png": "img/dg_shard16.webp", "dg_shard17.png": "img/dg_shard17.webp", "dg_shard2.png": "img/dg_shard2.webp", "dg_shard3.png": "img/dg_shard3.webp", "dg_shard4.png": "img/dg_shard4.webp", "dg_shard5.png": "img/dg_shard5.webp", "dg_shard6.png": "img/dg_shard6.webp", "dg_shard7.png": "img/dg_shard7.webp", "dg_shard8.png": "img/dg_shard8.webp", "dg_shard9.png": "img/dg_shard9.webp", "dg_shockwave.png": "img/dg_shockwave.webp", "dg_smoke.png": "img/dg_smoke.webp", "dg_streak.png": "img/dg_streak.webp", "dg_vortex_user.png": "img/dg_vortex_user.webp", "eye_flesh.png": "img/eye_flesh.webp", "eye_iris.png": "img/eye_iris.webp", "field.png": "img/field.webp", "fx_magic_e.png": "img/fx_magic_e.webp", "fx_mg_flare.png": "img/fx_mg_flare.webp", "fx_mg_ring.png": "img/fx_mg_ring.webp", "fx_mg_shard.png": "img/fx_mg_shard.webp", "fx_mg_streak.png": "img/fx_mg_streak.webp", "fx_naka.png": "img/fx_naka.webp", "fx_peachmagic.png": "img/fx_peachmagic.webp", "haki.png": "img/haki.webp", "kw_rest.png": "img/kw_rest.webp", "kw_rush.png": "img/kw_rush.webp", "kw_stand.png": "img/kw_stand.webp", "logo.png": "img/logo.webp", "mana.png": "img/mana.webp", "ship_art.png": "img/ship_art.webp"};window.GAME_VERSION=60;</script>
 <script>
 // ============ CARD DATA (transcribed from the card art) ============
 const SAN='สามพี่น้อง', SHIP='เรือหลวง', WCT='พี่น้องร่ำรา', NINE='9 ประกาศิต', MANA_MAX=10, HAND_MAX=6;
@@ -1962,6 +1977,19 @@ const ownerOf=c=>G&&(G.players||[G.me,G.ai]).find(p=>fieldCards(p).includes(c));
 // a player's number in G.players — the same on every computer (the host's order)
 const sideOf=p=>String(G.players.indexOf(p));
 const playerOf=s=>G.players[+s];
+// the mat a player sits at (same order as render(): 2v2 = me, my teammate, enemy 1, enemy 2)
+function matOf(p){
+  if(G.players.length<=2)return $(p===(G.vb||G.me)?'#mymat':'#oppmat');
+  if(p===G.me)return $('#mymat');
+  if(p.team===G.me.team)return $('#mymat2');
+  return $(G.players.filter(q=>q.team!==G.me.team)[0]===p?'#oppmat':'#oppmat2');
+}
+// 2v2: the clock sits in the mat's empty corner (own side: top left · enemy side, turned around: bottom right), sized to the mat
+function clockAt4(el,mat){
+  const r=mat.getBoundingClientRect(),k=Math.min(1,r.height*.3/76),w=76*k,opp=mat.classList.contains('opp');
+  el.style.transformOrigin='0 0';el.style.scale=k.toFixed(3);
+  el.style.left=(opp?r.right-w-4:r.left+4)+'px';el.style.top=(opp?r.bottom-w-4:r.top+4)+'px';
+}
 
 function newPlayer(ai,leaderId,name,list,foils,arts){
   // deck cards carry their own foil (id~foil entries); the chosen foil map only dresses the character card now
@@ -6162,7 +6190,7 @@ async function damage(o){
 function xuan2Fx(side){
   return new Promise(done=>{
     const p=playerOf(side),mine=p&&p===(G.vb||G.me);
-    const z=document.querySelector((mine?'#mymat':'#oppmat')+' .z-leader');
+    const z=p&&matOf(p).querySelector('.z-leader');
     const r=z?z.getBoundingClientRect():{left:innerWidth/2-60,top:innerHeight/2-80,width:120,height:168};
     const cx=r.left+r.width/2,cy=r.top+r.height/2,w=r.width,h=r.height;
     const fx=document.createElement('div');fx.className='x2fx';
@@ -6593,8 +6621,9 @@ function renderMat(mat,p,oppSide){
   mat.innerHTML='';mat.classList.toggle('turn',G.cur===p);
   const side=p===(G.vb||G.me)?'me':'ai';
   mat.classList.toggle('outp',!!p.out);
+  const small=G.players.length>2&&mat.clientWidth<430;mat.classList.toggle('small',small);mat.classList.toggle('tiny',small&&mat.clientWidth<260);
   const isFoe=G.players.length>2&&G.cur&&G.foe===p&&G.cur.team!==p.team;mat.classList.toggle('foe',isFoe);
-  if(G.players.length>2){const t=document.createElement('div');t.className='mattag';t.textContent=`${G.cur===p?'▶ ':isFoe?'🎯 ':''}${p===G.me?'คุณ':p.name} · ชีวิต ${p.life.length}${p.out?' · ☠ ออกแล้ว':''}`;mat.append(t)}
+  if(G.players.length>2){const t=document.createElement('div');t.className='mattag';const nmEl=document.createElement('span');nmEl.className='mtn';nmEl.textContent=`${G.cur===p?'▶ ':isFoe?'🎯 ':''}${p===G.me?'คุณ':p.name}`;const lf=document.createElement('span');lf.textContent=`· ชีวิต ${p.life.length}${p.out?' · ☠ ออกแล้ว':''}`;t.append(nmEl,lf);mat.append(t)}
   zone(mat,'leader',oppSide).append(unitEl(p,p.leader));
   p.allies.forEach((a,i)=>zone(mat,'a'+i,oppSide).append(unitEl(p,a)));
   if(p.vehicle){const vz=zone(mat,'vehicle',oppSide);
@@ -6614,7 +6643,7 @@ function renderMat(mat,p,oppSide){
   for(let i=0;i<p.manaActive;i++)ma.append(cardEl(null,{back:'mana.png'}));
   for(let i=0;i<p.manaRested;i++){const c=cardEl(null,{back:'mana.png'});c.classList.add('spent');ma.append(c)}
   const attached=units(p).reduce((s,u)=>s+u.mana,0);
-  const lbl=document.createElement('div');lbl.className='manalabel';lbl.textContent=`มานา ${p.manaActive} พร้อมใช้ · ${p.manaRested} ใช้แล้ว${attached?` · ${attached} ติดอยู่`:''} (สูงสุด ${MANA_MAX})`;
+  const lbl=document.createElement('div');lbl.className='manalabel';lbl.textContent=small?`มานา ${p.manaActive}/${p.manaActive+p.manaRested}${attached?` · ติด ${attached}`:''}`:`มานา ${p.manaActive} พร้อมใช้ · ${p.manaRested} ใช้แล้ว${attached?` · ${attached} ติดอยู่`:''} (สูงสุด ${MANA_MAX})`;
   // squeeze mana cards so up to 10 always fit inside the zone
   const mc=[...ma.querySelectorAll('.card')];
   if(mc.length){const w=mc[0].getBoundingClientRect().width,avail=ma.clientWidth*0.96;const m=mc.length>1?Math.min(4,(avail-mc.length*w)/(mc.length-1)):0;mc.forEach((c,i)=>c.style.marginLeft=(i?m:0)+'px')}
@@ -6861,8 +6890,8 @@ function timerShow(side,s,tot,paused,aside,aleft){
   let el=$('#tturn');if(!el){el=document.createElement('div');el.id='tturn';el.innerHTML='<div class="ttin"><div class="ttring"></div><div class="ttface"><b></b><small>วินาที</small></div></div>';document.body.append(el)}
   const p=G&&G.players?playerOf(side):null;
   if(!G||G.over||s==null||!p){el.style.display='none';return}
-  const mine=p===(G.vb||G.me),mat=$(G.players.length>2?(mine?'#mymat':'#oppmat'):(mine?'#mymat':'#oppmat'));if(!mat){el.style.display='none';return}
-  const r=mat.getBoundingClientRect();el.style.display='block';el.style.left=(r.left+14)+'px';el.style.top=(r.top+14)+'px';
+  const mine=p===(G.vb||G.me),mat=matOf(p);if(!mat){el.style.display='none';return}
+  const r=mat.getBoundingClientRect();el.style.display='block';if(G.players.length>2)clockAt4(el,mat);else{el.style.scale='';el.style.left=(r.left+14)+'px';el.style.top=(r.top+14)+'px'}
   el.classList.toggle('warn',s<=WARN_SEC&&!paused);el.classList.toggle('opp',!mine);el.classList.toggle('paused',!!paused);
   el.style.setProperty('--p',(Math.min(1,s/(TT.tot||TURN_SEC))*360).toFixed(1)+'deg');
   const b=el.querySelector('b');if(b.textContent!==String(s)){b.textContent=s;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick')}
@@ -6878,8 +6907,8 @@ function answerClock(aside,aleft){
   let el=$('#tturn2');if(!el){el=document.createElement('div');el.id='tturn2';el.innerHTML='<div class="ttin"><div class="ttring"></div><div class="ttface"><b></b><small>ตอบ</small></div></div>';document.body.append(el)}
   const p=G&&G.players&&aside!=null?playerOf(aside):null;
   if(!G||G.over||!p||aleft==null){el.style.display='none';return}
-  const mine=p===(G.vb||G.me),mat=$(mine?'#mymat':'#oppmat');if(!mat){el.style.display='none';return}
-  const r=mat.getBoundingClientRect();el.style.display='block';el.style.left=(r.right-90)+'px';el.style.top=(r.top+14)+'px';
+  const mine=p===(G.vb||G.me),mat=matOf(p);if(!mat){el.style.display='none';return}
+  const r=mat.getBoundingClientRect();el.style.display='block';if(G.players.length>2)clockAt4(el,mat);else{el.style.scale='';el.style.left=(r.right-90)+'px';el.style.top=(r.top+14)+'px'}
   el.classList.toggle('warn',aleft<=10);el.style.setProperty('--p',(Math.min(1,aleft/PROMPT_SEC)*360).toFixed(1)+'deg');
   el.querySelector('b').textContent=aleft;el.title=mine?'เวลาตอบของคุณ':`${p.name} กำลังคิด…`;
   if(mine&&aleft<=10&&aleft>0&&AU.ctx&&AU.on&&AU.on.sfx&&TT.abeep!==aleft){TT.abeep=aleft;try{tone({type:'square',f:1320,t:now(),dur:.05,r:.06,g:.05,lp:5000})}catch(e){}}
